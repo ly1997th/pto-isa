@@ -17,8 +17,9 @@ PTO 相关文档主要覆盖以下几类内容：
 
 如果您第一次接触 PTO Tile Lib，建议按以下顺序阅读：
 
-1. [快速开始指南](getting-started.md)：先完成环境准备并运行 CPU Simulator
-2. [ISA 总览](PTOISA.md)：建立对 PTO ISA 的整体认识
+1. [PTO ISA 教材](PTO-ISA-Textbook.md)：从第一个 Tile kernel 逐步学习到虚拟 ISA、后端与性能工程
+2. [快速开始指南](getting-started.md)：先完成环境准备并运行 CPU Simulator
+3. [ISA 总览](PTOISA.md)：建立对 PTO ISA 的整体认识
 3. [PTO 指令列表](isa/README.md)：按类别浏览已定义的标准操作
 4. [Tile 编程模型](coding/Tile.md)：理解 tile shape、tile mask 与数据组织方式
 5. [事件与同步](coding/Event.md)：理解 set/wait flag 与流水线同步
@@ -26,7 +27,10 @@ PTO 相关文档主要覆盖以下几类内容：
 
 ## 文档分类
 
-### 1. ISA 与指令参考
+### 1. 教材、ISA 与指令参考
+
+- [PTO ISA 教材](PTO-ISA-Textbook.md)：面向初学者的系统学习路径
+- [教材审校报告](PTO-ISA-Textbook-Audit-Report.md)：来源、修改依据与验证结果
 
 - [虚拟 ISA 手册入口](PTO-Virtual-ISA-Manual.md)：PTO ISA 手册总入口
 - [ISA 总览](PTOISA.md)：介绍 PTO ISA 的背景、目标与整体结构
