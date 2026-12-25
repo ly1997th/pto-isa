@@ -1,6 +1,6 @@
 # PTO ISA 教材优化审校报告
 
-审校对象：`https://github.com/ly1997th/pto-isa`  
+审校对象：`https://github.com/ly1997th/pto-isa`
 基线：`main`，审校日期：2026-12-25（Asia/Shanghai）
 
 ## 1. 现有材料定位
